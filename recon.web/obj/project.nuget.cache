@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "grRAjwc/p0U=",
+  "success": true,
+  "projectFilePath": "C:\\dev\\summerproject\\recon.web\\recon.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nathan\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
